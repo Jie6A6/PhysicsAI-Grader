@@ -1,0 +1,5 @@
+{
+  "name": "PhysicsAI Grader",
+  "description": "An intelligent assistant for physics teachers to batch grade student answer sheets using Gemini 3 Pro.",
+  "requestFramePermissions": []
+}
